@@ -1,4 +1,3 @@
-
 import hashlib
 import json
 from pathlib import Path
@@ -21,7 +20,6 @@ from src.agent.graph import build_agent
 # 1. PAGE CONFIGURATION
 # ==================================================
 
-# Transparent favicon to remove the default Streamlit tab logo.
 blank_favicon = Image.new(
     "RGBA",
     (32, 32),
@@ -57,7 +55,7 @@ st.html("""
     width: 100%;
     max-width: 1600px;
     margin: 0 auto;
-    padding: 1.2rem clamp(1.2rem, 2.5vw, 2.5rem) 4rem;
+    padding: 4rem clamp(1.2rem, 2.5vw, 2.5rem) 4rem;
 }
 
 
@@ -125,22 +123,7 @@ p {
 }
 
 
-/* ---------- Sticky header ---------- */
-
-/*
-The header is inside a keyed Streamlit container.
-It naturally respects the main content width.
-No hardcoded sidebar offset or fixed left position.
-*/
-
-.st-key-nocode_header {
-    position: sticky;
-    top: 3rem;
-    z-index: 1000;
-    background: #F5F7FB;
-    padding-top: 0.35rem;
-    padding-bottom: 0.65rem;
-}
+/* ---------- Application header ---------- */
 
 .nocode-header-card {
     width: 100%;
@@ -149,23 +132,27 @@ No hardcoded sidebar offset or fixed left position.
     border: 1px solid #DCE4EF;
     border-left: 4px solid #2563EB;
     border-radius: 13px;
-    padding: 13px 22px;
-    box-shadow: 0 3px 14px rgba(23, 43, 77, 0.055);
+    padding: 16px 22px;
+    margin-bottom: 1.5rem;
 }
 
 .nocode-header-title {
-    color: #172033;
+    display: block;
+    color: #172033 !important;
     font-size: 25px;
     font-weight: 800;
     letter-spacing: -0.7px;
     line-height: 1.3;
+    margin: 0;
 }
 
 .nocode-header-tagline {
-    color: #334155;
+    display: block;
+    color: #334155 !important;
     font-size: 12px;
     font-weight: 500;
-    margin-top: 3px;
+    line-height: 1.5;
+    margin-top: 4px;
 }
 
 
@@ -294,15 +281,11 @@ hr {
     }
 
     .nocode-header-card {
-        padding: 11px 15px;
+        padding: 13px 16px;
     }
 
     .nocode-header-title {
         font-size: 21px;
-    }
-
-    .st-key-nocode_header {
-        top: 3rem;
     }
 
 }
@@ -499,22 +482,20 @@ with st.sidebar:
 
 
 # ==================================================
-# 6. STICKY APPLICATION HEADER
+# 6. APPLICATION HEADER
 # ==================================================
 
-with st.container(key="nocode_header"):
-
-    st.html("""
-    <div class="nocode-header-card">
-        <div class="nocode-header-title">
-            NoCode Analyst
-        </div>
-
-        <div class="nocode-header-tagline">
-            Analyze your data without code
-        </div>
+st.html("""
+<div class="nocode-header-card">
+    <div class="nocode-header-title">
+        NoCode Analyst
     </div>
-    """)
+
+    <div class="nocode-header-tagline">
+        Analyze your data without code
+    </div>
+</div>
+""")
 
 
 # ==================================================

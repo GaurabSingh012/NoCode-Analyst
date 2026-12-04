@@ -8,6 +8,16 @@
   An AI-powered data analyst that turns natural-language questions into data analysis, insights, and visualizations.
 </p>
 
+<p align="center">
+  <a href="https://nocode-analyst.streamlit.app/">
+    <strong>🚀 Try Live Demo</strong>
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/GaurabSingh012/NoCode-Analyst">
+    GitHub Repository
+  </a>
+</p>
+
 ---
 
 ## Overview
@@ -21,6 +31,14 @@ The application uses **Google Gemini** to understand user questions and select a
 The analysis is performed using Pandas, with Matplotlib used to generate visualizations. Results are presented through an interactive Streamlit interface.
 
 The goal is simple: make data analysis as easy as having a conversation.
+
+## How to Use
+
+1. Open the [Live Demo](https://nocode-analyst.streamlit.app/).
+2. Upload your dataset in CSV, Excel, or JSON format.
+3. Ask questions about your data using natural language.
+4. Let the AI agent select and execute the appropriate analysis tools.
+5. Explore the results, insights, and visualizations.
 
 ## Key Features
 
@@ -152,7 +170,6 @@ flowchart TD
 agentic-data-analyst/
 │
 ├── app.py
-│
 ├── requirements.txt
 ├── .env.example
 ├── .gitignore
@@ -220,15 +237,11 @@ Connects the agent with the available data-analysis tools.
 
 **`src/config.py`**
 
-Handles application configuration.
+Handles application configuration and Gemini model initialization.
 
-**`scripts/`**
+**`scripts/**` and **`tests/`**
 
-Contains standalone scripts for testing Gemini tool selection and LangGraph agent behaviour.
-
-**`tests/`**
-
-Contains automated tests for data ingestion and analysis functionality.
+Contain standalone integration scripts and automated tests for the agent, ingestion, and analysis functionality.
 
 ---
 
@@ -266,100 +279,6 @@ The exact results depend on the columns and data available in the uploaded datas
 
 ---
 
-## Getting Started
-
-### Prerequisites
-
-- Python 3.10 or later.
-- A Google Gemini API key.
-- Git.
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/<your-username>/nocode-analyst.git
-
-cd nocode-analyst
-```
-
-### 2. Create a Virtual Environment
-
-```bash
-python -m venv .venv
-```
-
-Activate the environment.
-
-**Linux / macOS**
-
-```bash
-source .venv/bin/activate
-```
-
-**Windows**
-
-```bash
-.venv\Scripts\activate
-```
-
-### 3. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure Environment Variables
-
-Create a local environment file:
-
-```bash
-cp .env.example .env
-```
-
-Add your Gemini API key using the environment variable name specified in `.env.example`.
-
-Keep your API key private. Never commit `.env` to GitHub.
-
-### 5. Start the Application
-
-```bash
-streamlit run app.py
-```
-
-Open the application in your browser:
-
-```text
-http://localhost:8501
-```
-
----
-
-## Testing
-
-The project includes automated tests for its ingestion and analysis modules.
-
-Run the complete test suite:
-
-```bash
-pytest
-```
-
-Standalone scripts are also available for testing the Gemini integration and LangGraph agent:
-
-**Test Gemini tool selection**
-
-```bash
-python scripts/test_gemini_tools.py
-```
-
-**Test LangGraph agent**
-
-```bash
-python scripts/test_langgraph_agent.py
-```
-
----
-
 ## Design Principles
 
 The project follows a modular architecture to keep its components independent and maintainable.
@@ -392,7 +311,9 @@ Potential areas for further development include:
 
 B.Tech in Artificial Intelligence and Machine Learning
 
-GitHub: [GaurabSingh012](https://github.com/GaurabSingh012)
+- GitHub: [GaurabSingh012](https://github.com/GaurabSingh012)
+- Project: [NoCode Analyst](https://github.com/GaurabSingh012/NoCode-Analyst)
+- Live Demo: [nocode-analyst.streamlit.app](https://nocode-analyst.streamlit.app/)
 
 ---
 
