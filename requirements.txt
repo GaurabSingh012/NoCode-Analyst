@@ -1,0 +1,24 @@
+# Agent orchestration
+langgraph
+langchain-google-genai
+
+# Data processing
+pandas
+numpy
+
+# File format support
+openpyxl
+xlrd
+
+# Visualisation
+matplotlib
+
+# Frontend
+streamlit
+
+# Configuration and validation
+python-dotenv
+pydantic
+
+# Testing
+pytest
