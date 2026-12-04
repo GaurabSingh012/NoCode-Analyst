@@ -1,6 +1,6 @@
 
 from pathlib import Path
-
+from uuid import uuid4
 import pandas as pd
 import matplotlib.pyplot as plt
 
@@ -105,7 +105,7 @@ def create_analysis_tools(df: pd.DataFrame):
         output_dir = Path("data/generated")
         output_dir.mkdir(parents=True, exist_ok=True)
 
-        chart_path = output_dir / "latest_chart.png"
+        chart_path = output_dir / f"chart_{uuid4().hex[:12]}.png"
 
         fig.savefig(
             chart_path,
