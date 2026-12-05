@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://nocode-analyst.streamlit.app/">
-    <strong>🚀 Try Live Demo</strong>
+    <strong> Try Live Demo</strong>
   </a>
   &nbsp; | &nbsp;
   <a href="https://github.com/GaurabSingh012/NoCode-Analyst">
